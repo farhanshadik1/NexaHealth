@@ -1,1 +1,5 @@
 "Implemented Features" 
+"## T-5 : Implement Doctor Dashboard" 
+"This task provide implementing the dashboard with doctor profile,patient appointments" 
+"**Status :Implemented**" 
+""
